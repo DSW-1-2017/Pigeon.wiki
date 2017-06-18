@@ -52,7 +52,7 @@ RabbitMQ é o agente de mensagens de código aberto mais popular presente em vá
 ### Descrição Arquitetural
 ***
 
-A arquitetura utilizada foi a de objetos distribuidos na qual se utiliza de um mediador intermediando o processo de comunicação para que o cliente utilize de um serviço do RabbitMQ de maneira fácil e rápida.
+A arquitetura utilizada foi orientado a arquitetura distribuida na qual se utiliza de um mediador intermediando o processo de comunicação para que o cliente utilize de um serviço do RabbitMQ de maneira fácil e rápida.
 
 Temos como hot spots os tipos de comunicação de mensagens simples ou de publish e subscribe podendo futuramente ser extendido para novos tipos de comunicação. O principal padrão de projeto utilizado foi o command que controlar as chamadas a um determinado componente, modelando cada requisição como um objeto. Permitir que as operações possam ser desfeitas, enfileiradas ou registradas através de comandos. A ideia do Command é abstrair um comando que deve ser executado, pois não é possível executá-lo naquele momento (pois precisamos por em uma fila ou coisa do tipo) algo que se encaixa perfeitamente com o contexto do RabbitMQ.
 
