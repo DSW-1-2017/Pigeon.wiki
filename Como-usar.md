@@ -9,7 +9,7 @@ Aqui, cabe exemplificar, mostrando uma instanciação sendo realizada, gerando u
 Falar um pouco sobre a licença do mesmo
 
 ***
-#### Bonus
+#### Bônus
 ***
 
 Framework implementado em python com a utilização do padrão de projeto strategy
