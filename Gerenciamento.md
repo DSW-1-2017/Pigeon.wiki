@@ -100,7 +100,7 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 |Médio|6-14 |Mitigação do risco|
 |Alto |15-25|Prevenção do risco|
 
-<a name="controle" />
+<a name="controle"></a>
 ## 5. Controle de riscos
 
 |Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
