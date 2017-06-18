@@ -1,0 +1,19 @@
+## Contextualização sobre o framework
+
+Texto explicanto o que é o framework em linguagem natural
+
+***
+#### Nicho de aplicação
+***
+
+Quais são os gaps tecnologicos
+
+***
+#### Descrição Arquitetural
+***
+
+estilo e padrões arquiteturais, hot spots e frozen spots e padrões de projeto
+
+***
+#### Embasamento Tecnologico
+***
