@@ -7,3 +7,11 @@ Aqui, cabe exemplificar, mostrando uma instanciação sendo realizada, gerando u
 ***
 
 Falar um pouco sobre a licença do mesmo
+
+***
+#### Bonus
+***
+
+Framework implementado em python com a utilização do padrão de projeto strategy
+
+Link: https://github.com/DSW-1-2017/PyPigeon
