@@ -17,3 +17,5 @@ estilo e padrões arquiteturais, hot spots e frozen spots e padrões de projeto
 ***
 #### Embasamento Tecnologico
 ***
+
+Falar sobre a tecnologia utilizada no framework - linguagem e o RabbitMQ
