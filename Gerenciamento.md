@@ -103,13 +103,11 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 
 |Risco|Probabilidade|Impacto|Prioridade|Estratégia de controle|Responsável|
 |:---:|:------------|:------|:---------|:---------------------|:----------|
-|Desistência|1 - Muito baixa|5 - muito alto|5 - Baixo: Aceitação do risco|Continuar trabalhando no projeto com a equipe que sobrar|Todos|
+|Desistência|5 - Muito alta|5 - muito alto|25 - Alto: Prevenção do risco|Continuar trabalhando no projeto com a equipe que sobrar e aumentar a produtividade|Todos|
 |Falha no planejamento do projeto|2 - Baixa|4 - Alto|8 - Médio: Mitigação do risco|Planejar novamente o projeto|Todos|
-|Mudanças no escopo|4 - Alta|4 - Alto|16 - Alto: Prevenção do risco|Ajustar e priorizar os documentos e funcionalidades|Todos|
+|Mudanças no escopo|2 - Alta|4 - Alto|8 - Medio: Mitigação do risco|Ajustar e priorizar os documentos e funcionalidades|Todos|
 |Não cumprimento do escopo|4 - Alta|2 - Baixo|8 - Médio: Mitigação do risco|Diminuir o escopo|Todos|
-|Baixo domínio sobre a tecnologia|3 - Moderada|5 - Muito alta|15 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Todos|
+|Baixo domínio sobre a tecnologia|4 - Alta|5 - Muito alta|20 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Todos|
 |Funcionalidades com maior dificuldade que o esperado|3 - Alta|4 - Alto|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|Todos|
-|Não respeito aos prazos e cronogramas|3 - Moderada|4 - Alto|12 - Médio: Mitigação do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Todos|
-|Baixa utilização do sistema|4 - Alta|5 - Muito alta|20 - Alta: Prevenção do risco|Maior investimento na divulgação da aplicação e na UX dela|Todos|
-|Alta utilização do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Aumentar a capacidade de armazenamento e processamento dos servidores a media que aumenta a utilização do sistema|Todos|
-|Arquitetura não estar sólida para a construção do sistema|3 - Moderado|5 - Muito alta|15 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Todos|
+|Não respeito aos prazos e cronogramas|5 - Muito Alta|3 - Moderado|15 - Alto: Prevenção do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Todos|
+|Arquitetura não estar sólida para a construção do sistema|4 - Alto|5 - Muito alta|20 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Todos|
