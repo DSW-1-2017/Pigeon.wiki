@@ -113,3 +113,16 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 |Funcionalidades com maior dificuldade que o esperado|3 - Alta|4 - Alto|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|Todos|
 |Não respeito aos prazos e cronogramas|5 - Muito Alta|3 - Moderado|15 - Alto: Prevenção do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Todos|
 |Arquitetura não estar sólida para a construção do sistema|4 - Alto|5 - Muito alta|20 - Alto: Prevenção do risco|Implementar as funcionalidades críticas primeiro para validar a arquitetura utilizada|Todos|
+
+<a name="cronograma"></a>
+## 6. Cronograma
+
+![img](https://user-images.githubusercontent.com/14116020/27264143-038545be-544f-11e7-9aff-c84bad32f9d9.png)
+
+<a name="conhecimento"></a>
+## 7. Quadro de conhecimento
+
+
+
+<a name="analise"></a>
+## 8. Análise e Resultado
