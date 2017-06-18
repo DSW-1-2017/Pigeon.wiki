@@ -3,7 +3,7 @@
 O framework criando em ruby foi feito para intermediar a utilização de serviços do RabbitMQ de maneira rápida e fácil, serviços esses de comunicação entre microserviços de várias maneiras, podendo ser simples, através de publish e subscribe entre outros, o framework encapsula a complexidade da comunicação para que o cliente possa utiliza-la sem se preocupar com sua implementação ou como ela funciona.
 
 ***
-#### Nicho de aplicação
+### Nicho de aplicação
 ***
 
 Muitas aplicações web iniciam suas vidas como projetos únicos que podem ser contidos em uma única pasta de projeto e um único repositório git que, inicialmente, facilita o desenvolvimento, teste e escala. Esse padrão é comumente conhecido como uma aplicação monolítica.
@@ -19,7 +19,7 @@ A comunicação entre os microservices é feita através de filas RabbitMQ, o qu
 O framework proposto Pigeon tem como finalidade facilitar a utilização dos tipos de comunicação suportados pelo RabbitMQ para que o usuário possa de maneira rápida escolher o tipo de comunicação e usa-lo sem se preocupar com a implementação do mesmo. Isso irá facilitar comunicação entre microserviços.
 
 ***
-#### Embasamento Tecnologico
+### Embasamento Tecnologico
 ***
 
 As técnologias utilizadas foram a linguagem Ruby e o RabbitMQ.
@@ -49,7 +49,7 @@ Observe que o produtor, o consumidor e o corretor não precisam residir no mesmo
 RabbitMQ é o agente de mensagens de código aberto mais popular presente em várias empresas grandes e pequenas.[2]
 
 ***
-#### Descrição Arquitetural
+### Descrição Arquitetural
 ***
 
 A arquitetura utilizada foi a de objetos distribuidos na qual se utiliza de um mediador intermediando o processo de comunicação para que o cliente utilize de um serviço do RabbitMQ de maneira fácil e rápida.
@@ -63,6 +63,6 @@ Além dos hot spots que são genéricos, adaptáveis e normalmente são classea 
 #### Referências
 ***
 
-* [1]: https://pt.wikipedia.org/wiki/Ruby_(linguagem_de_programa%C3%A7%C3%A3o)
-* [2]: https://www.rabbitmq.com/
-* [3]: http://blog.codescrum.com/2014/12/16/Microservices_with_RabbitMQ_and_Docker/
+* 1: [Ruby](https://pt.wikipedia.org/wiki/Ruby_(linguagem_de_programa%C3%A7%C3%A3o))
+* 2: [RabbitMQ](https://www.rabbitmq.com/)
+* 3: [Microservice](http://blog.codescrum.com/2014/12/16/Microservices_with_RabbitMQ_and_Docker/)
