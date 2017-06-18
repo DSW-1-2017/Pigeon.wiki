@@ -1,6 +1,6 @@
 ## Contextualização sobre o framework
 
-O framework criando em ruby foi feito para intermediar a utilização de serviços do RabbitMQ de maneira rápida e fácil, serviços esses de comunicação entre microserviços de várias maneiras, podendo ser simples, através de publish e subscribe entre outros, o framework encapsula a complexidade da comunicação para que o cliente possa utiliza-la sem se preocupar com sua implementação ou como ela funciona.
+É um framework desenvolvido em ruby que foi feito para intermediar a utilização de serviços do RabbitMQ de maneira rápida e fácil, serviços esses de comunicação entre componentes/serviços por meio de diferentes tipos de contexto de troca de mensagens, podendo ser simples, através de publish e subscribe entre outros, o framework encapsula a complexidade da comunicação para que o cliente possa utiliza-la sem se preocupar com sua implementação ou como ela funciona.
 
 ***
 ### Nicho de aplicação
@@ -48,16 +48,18 @@ Observe que o produtor, o consumidor e o corretor não precisam residir no mesmo
 
 RabbitMQ é o agente de mensagens de código aberto mais popular presente em várias empresas grandes e pequenas.[2]
 
+Para mais informações acesse: https://www.rabbitmq.com/
+
 ***
 ### Descrição Arquitetural
 ***
 
 A arquitetura utilizada foi orientado a arquitetura distribuida na qual se utiliza de um mediador intermediando o processo de comunicação para que o cliente utilize de um serviço do RabbitMQ de maneira fácil e rápida.
 
-Temos como hot spots os tipos de comunicação de mensagens simples ou de publish e subscribe podendo futuramente ser extendido para novos tipos de comunicação. O principal padrão de projeto utilizado foi o command que controlar as chamadas a um determinado componente, modelando cada requisição como um objeto. Permitir que as operações possam ser desfeitas, enfileiradas ou registradas através de comandos. A ideia do Command é abstrair um comando que deve ser executado, pois não é possível executá-lo naquele momento (pois precisamos por em uma fila ou coisa do tipo) algo que se encaixa perfeitamente com o contexto do RabbitMQ.
+Temos como hot spots os tipos de contexto de troca de mensagens podendo ser simples ou de publish e subscribe podendo futuramente ser extendido para novos tipos de comunicação. O principal padrão de projeto utilizado foi o command que controlar as chamadas a um determinado componente, modelando cada requisição como um objeto. Permitir que as operações possam ser desfeitas, enfileiradas ou registradas através de comandos. A ideia do Command é abstrair um comando que deve ser executado, pois não é possível executá-lo naquele momento (pois precisamos por em uma fila ou coisa do tipo) algo que se encaixa perfeitamente com o contexto do RabbitMQ.
 
 Além dos hot spots que são genéricos, adaptáveis e normalmente são classea abstratas, no nosso caso a classe 
- Message, temos também alguns frozen spots que são fixos e normalmente é o core da aplicação, tornando o projeto uma caixa cinza que é um mix de caixa branca e caixa preta.
+ Message, temos também alguns frozen spots que são fixos e normalmente é o core da aplicação, tornando o projeto uma caixa cinza.
 
 ***
 #### Referências
