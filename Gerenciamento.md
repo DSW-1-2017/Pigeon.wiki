@@ -124,7 +124,7 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 Abaixo são os riscos que efetivamente ocorreu e o resultado obtido pelo gerenciamento.
 
 |Risco|Prioridade|Estratégia de controle|Resultado|
-|:---:|:------------|:------|:---------|:---------------------|:----------|
+|:---:|:---------|:---------------------|:--------|
 |Desistência|25 - Alto: Prevenção do risco|Continuar trabalhando no projeto com a equipe que sobrar e aumentar a produtividade|Mesmo com a desistencia de alguns membros a equipe continuou firme a finalizar o projeto|
 |Baixo domínio sobre a tecnologia|20 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Os membros da equipe sempre ajudavem uns aos outros para suprir a falta de conhecimento na tecnologia ruby e RabbitMQ, porém poucos membros conseguiram codar de fato.|
 |Funcionalidades com maior dificuldade que o esperado|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A tecnologia mais desafiadora do projeto foi aprender a usar o RabbitMQ, porém seus tutorias eram bem simples e didatico|
