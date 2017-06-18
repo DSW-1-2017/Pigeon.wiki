@@ -8,6 +8,8 @@
 1. <a href="#qualidade">Qualificação dos riscos</a>
 1. <a href="#controle">Controle de riscos</a>
 1. <a href="#cronograma">Cronograma</a>
+1. <a href="#conhecimento">Quadro de conhecimento</a>
+1. <a href="#analise">Análise e Resultados</a>
 
 ***
 
