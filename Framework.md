@@ -14,7 +14,7 @@ Um dos principais desafios que enfrentamos ao desenvolver uma aplicação usando
 
 Cada microservice tem a responsabilidade de fazer uma tarefa simples e retornar o resultado ao sistema de mensagens subjacente para que outro microservice continue no trabalho.
 
-A comunicação entre os microservices é feita através de filas RabbitMQ, o que resulta em um microservice que consome dados de uma fila e publica o resultado para outra fila. Como resultado, uma cadeia de microservices processa os pedidos.[3]
+A comunicação entre os microservices é feita através de filas RabbitMQ.[3]
 
 O framework proposto Pigeon tem como finalidade facilitar a utilização dos tipos de comunicação suportados pelo RabbitMQ para que o usuário possa de maneira rápida escolher o tipo de comunicação e usa-lo sem se preocupar com a implementação do mesmo. Isso irá facilitar comunicação entre microserviços.
 
