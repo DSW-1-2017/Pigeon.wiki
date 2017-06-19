@@ -119,7 +119,7 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 ![img](https://user-images.githubusercontent.com/14116020/27264143-038545be-544f-11e7-9aff-c84bad32f9d9.png)
 
 <a name="analise"></a>
-## 8. Análise e Resultado
+## 7. Análise e Resultado
 
 Abaixo são os riscos que efetivamente ocorreu e o resultado obtido pelo gerenciamento.
 
