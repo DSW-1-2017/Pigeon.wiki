@@ -139,7 +139,7 @@ Abaixo são os riscos que efetivamente ocorreu e o resultado obtido pelo gerenci
 |Funcionalidades com maior dificuldade que o esperado|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A tecnologia mais desafiadora do projeto foi aprender a usar o RabbitMQ, porém seus tutorias eram bem simples e didático|
 |Não respeito aos prazos e cronogramas|15 - Alto: Prevenção do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Devido as provas algumas atividades atrasaram bastante, porém foram realizadas|
 
-<a name="respostas"></a>
+<a name="resposta"></a>
 ## 8. Respostas aos Resultados
 Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. As respostas tratadas devem implicar em mais recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto.
 
