@@ -1,5 +1,13 @@
 ## Planos de risco e cronograma
 
+## Histórico de versão
+
+|Data|Versão|Descrição|Responsável|
+|:--:|:----:|:--------|:----------|
+|18/06/2017|1.0.0|Início do plano de riscos, cronograma|Victor Arnaud|
+|18/06/2017|1.1.0|Análise de resultados|Victor Arnaud e Henrique Lopes|
+|22/06/2017|1.2.0|Finalizando o plano de riscos, alterações e revisão geral|Henrique Lopes|
+
 ## Sumário
 
 1. <a href="#objetivos">Objetivos.</a>
@@ -9,6 +17,7 @@
 1. <a href="#controle">Controle de riscos</a>
 1. <a href="#cronograma">Cronograma</a>
 1. <a href="#analise">Análise e Resultados</a>
+1. <a href="#resposta">Respostas aos Resultados</a>
 
 ***
 
@@ -106,7 +115,7 @@ Com o resultado da matriz de probabilidade, temos a seguinte estratégia de gere
 |:---:|:------------|:------|:---------|:---------------------|:----------|
 |Desistência|5 - Muito alta|5 - muito alto|25 - Alto: Prevenção do risco|Continuar trabalhando no projeto com a equipe que sobrar e aumentar a produtividade|Todos|
 |Falha no planejamento do projeto|2 - Baixa|4 - Alto|8 - Médio: Mitigação do risco|Planejar novamente o projeto|Todos|
-|Mudanças no escopo|2 - Alta|4 - Alto|8 - Medio: Mitigação do risco|Ajustar e priorizar os documentos e funcionalidades|Todos|
+|Mudanças no escopo|2 - Alta|4 - Alto|8 - Médio: Mitigação do risco|Ajustar e priorizar os documentos e funcionalidades|Todos|
 |Não cumprimento do escopo|4 - Alta|2 - Baixo|8 - Médio: Mitigação do risco|Diminuir o escopo|Todos|
 |Baixo domínio sobre a tecnologia|4 - Alta|5 - Muito alta|20 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Todos|
 |Funcionalidades com maior dificuldade que o esperado|3 - Alta|4 - Alto|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|Todos|
@@ -125,7 +134,17 @@ Abaixo são os riscos que efetivamente ocorreu e o resultado obtido pelo gerenci
 
 |Risco|Prioridade|Estratégia de controle|Resultado|
 |:---:|:---------|:---------------------|:--------|
-|Desistência|25 - Alto: Prevenção do risco|Continuar trabalhando no projeto com a equipe que sobrar e aumentar a produtividade|Mesmo com a desistencia de alguns membros a equipe continuou firme a finalizar o projeto|
-|Baixo domínio sobre a tecnologia|20 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Os membros da equipe sempre ajudavem uns aos outros para suprir a falta de conhecimento na tecnologia ruby e RabbitMQ, porém poucos membros conseguiram codar de fato.|
-|Funcionalidades com maior dificuldade que o esperado|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A tecnologia mais desafiadora do projeto foi aprender a usar o RabbitMQ, porém seus tutorias eram bem simples e didatico|
+|Desistência|25 - Alto: Prevenção do risco|Continuar trabalhando no projeto com a equipe que sobrar e aumentar a produtividade|Mesmo com a desistência de alguns membros a equipe continuou firme a finalizar o projeto|
+|Baixo domínio sobre a tecnologia|20 - Alto: Prevenção do risco|Treinamentos constantes sobre os diversos aspectos da tecnologia empregada|Os membros da equipe sempre ajudavam uns aos outros para suprir a falta de conhecimento na tecnologia ruby e RabbitMQ, porém poucos membros conseguiram contribuir com código de fato.|
+|Funcionalidades com maior dificuldade que o esperado|12 - Médio: Mitigação do risco|Estudo prévio sobre as tecnologias mais desafiadoras relativas ao projeto|A tecnologia mais desafiadora do projeto foi aprender a usar o RabbitMQ, porém seus tutorias eram bem simples e didático|
 |Não respeito aos prazos e cronogramas|15 - Alto: Prevenção do risco|Comprometimento constante para manter o alinhamento as atividades e datas de entrega|Devido as provas algumas atividades atrasaram bastante, porém foram realizadas|
+
+<a name="respostas"></a>
+## 8. Respostas aos Resultados
+Planejar as respostas aos riscos tem como objetivo desenvolver opções e ações para aumentar as oportunidades e reduzir as ameaças aos objetivos do projeto. As respostas tratadas devem implicar em mais recursos e atividades no orçamento, cronograma e plano de gerenciamento do projeto.
+
+|Resultado|Resposta|Impactos|Sucesso|
+|:---------:|:------------------|:---------------------|:----|
+|Baixo domínio sobre a tecnologia|Como membros da equipe sempre ajudavam uns aos outros, foi necessário reuniões de desenvolvimento com mais dedicação do que previsto para realizar as entregas|Cronograma e plano de gerenciamento|Sim|
+|Funcionalidades com maior dificuldade que o esperado|Tecnologia foi uma grande barreira, mas foi optado por trilhar diversos tutoriais e testes e mais de uma linguagem ou cenário|Diagrama de classes e visão do sistema|Sim|
+|Não respeito aos prazos e cronogramas|Provas, eventos e imprevistos aconteceram, porém todos o trabalho envolvendo esses acontecimentos foram realocados para horários alternativos para cumprimento dos prazos|Cronograma e plano de gerenciamento|Sim|
