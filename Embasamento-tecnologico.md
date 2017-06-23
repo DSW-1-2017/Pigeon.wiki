@@ -40,7 +40,7 @@ RabbitMQ é o agente de mensagens de código aberto mais popular presente em vá
 
 ![simple](https://user-images.githubusercontent.com/14116020/27462247-c93f5e0e-5795-11e7-9dc6-636de2c1088a.png)
 
-Este tipo de comunicação é bem simples, como o nome já diz. Temos um produtor (remetente) que envia uma única mensagem que entra na fila e um consumidor (receptor) que está observando essa fila recebe mensagens.
+Este tipo de comunicação é bem simples, como o nome já diz. Temos um produtor (remetente) que envia uma única mensagem que entra na fila e um consumidor (receptor) que está observando essa fila recebe a mensagem.
 
 No diagrama acima, "P" é nosso produtor e "C" é nosso consumidor. A caixa no meio é uma fila (queue) - um buffer de mensagens que RabbitMQ mantém em nome do consumidor.
 
