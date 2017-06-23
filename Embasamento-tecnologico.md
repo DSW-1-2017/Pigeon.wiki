@@ -60,14 +60,35 @@ A idéia central desse modelo de mensagens é que o produtor nunca envia mensage
 
 Em vez disso, o produtor só pode enviar mensagens para um exchange. Um exchange por um lado, recebe mensagens de produtores e o outro lado as empurra para filas. O Exchange deve saber exatamente o que fazer com uma mensagem que recebe. Ele pode anexar em uma fila particular, pode anexar em várias filas, ou simplismente descartar. As regras para isso são definidas pelo tipo de exchange, para o nosso tipo de comunicação PUBSUB iremos usar o exchange do tipo **fanout** definida pelo RabbitMQ.
 
-Esse tipo de comunicação é muito utilizando em alguns frameworks em javascript como Meteor que utiliza dessa comunicação para passar dados do backend para o frontend.
+Esse tipo de comunicação é muito utilizando em alguns frameworks em javascript como Meteor que utiliza dessa comunicação para passar dados do backend para o frontend, também é usado a comunicação RPC.
 
 ***
 #### Comunicação RPC
 ***
+
+Chamada Remota de Procedimento (RPC, acrônimo de Remote Procedure Call) é uma tecnologia de comunicação entre processos que permite a um programa de computador chamar um procedimento em outro computador, conectado por uma rede. RPC é uma tecnologia popular para a implementação do modelo cliente-servidor de computação distribuída. [1]
+
+Basicamente um cliente envia uma mensagem de solicitação e um servidor responde com uma mensagem de resposta. Para receber uma resposta, o cliente precisa enviar um endereço de fila de retorno de chamada ou "callback_queue" com o pedido. Va
+
+![image](https://user-images.githubusercontent.com/14116020/27462994-10230adc-579b-11e7-801d-482f571aef4d.png)
+
+Como funciona:
+
+1. Quando o Cliente é iniciado, ele cria uma fila de retorno de chamada anônima exclusiva.
+
+2. Para uma solicitação RPC, o Cliente envia uma mensagem com duas propriedades: **reply_to**, que está configurado para a fila de retorno de chamada e **correlational_id**, que é definido como um valor exclusivo para cada solicitação.
+
+3. O pedido é enviado para uma fila **rpc_queue**.
+
+4. O RPC worker ou servidor está aguardando pedidos nessa fila. Quando um pedido aparece, ele faz o trabalho e envia uma mensagem com o resultado de volta ao Cliente, usando a fila do campo **reply_to**.
+
+5. O cliente aguarda dados na fila de retorno de chamada. Quando uma mensagem aparece, ele verifica a propriedade **correlational_id**. Se corresponder ao valor da solicitação, ele retorna a resposta ao aplicativo.
+
 
 ***
 #### Referências
 ***
 
 Para mais informações acesse: https://www.rabbitmq.com/
+
+1: https://pt.wikipedia.org/wiki/Chamada_de_procedimento_remoto 
