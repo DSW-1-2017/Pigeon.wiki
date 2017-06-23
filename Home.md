@@ -9,6 +9,7 @@
 | Henrique | [@hlopes13](https://github.com/hlopes13) |
 | Luan| [@luanguimaraesla](https://github.com/luanguimaraesla) |
 | Victor | [@VictorArnaud](https://github.com/VictorArnaud) |
+| Vinicius | [@VinyPinheiro](https://github.com/VinyPinheiro) |
 | Wesley | [@wparaujo](https://github.com/wparaujo) |
 
 ## Colaboradores 
