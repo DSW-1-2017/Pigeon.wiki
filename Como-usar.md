@@ -1,6 +1,9 @@
 ## Como instanciar o framework
+Não está publicado no rubygems. Fazer o clone do projeto e dentro do diretório:
 
-Aqui, cabe exemplificar, mostrando uma instanciação sendo realizada, gerando uma aplicação concreta a partir do uso do framework. As simple as possible
+```
+$ gem install ./pigeon-0.0.1.gem
+```
 
 ***
 #### Licença do framework
