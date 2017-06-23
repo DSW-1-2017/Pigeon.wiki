@@ -17,4 +17,4 @@
 | Nome | Github |
 | ----- | ----- |
 | Rafael Akiyoshi | [@rafaelakiyoshi](https://github.com/rafaelakiyoshi)|
-| Henrique | [@mileneserrano](https://github.com/mileneserrano) |
+| Milene Serrado | [@mileneserrano](https://github.com/mileneserrano) |
