@@ -38,9 +38,29 @@ RabbitMQ é o agente de mensagens de código aberto mais popular presente em vá
 #### Comunicação Simples
 ***
 
+![simple](https://user-images.githubusercontent.com/14116020/27462247-c93f5e0e-5795-11e7-9dc6-636de2c1088a.png)
+
+Este tipo de comunicação é bem simples, como o nome já diz. Temos um produtor (remetente) que envia uma única mensagem e um consumidor (receptor) que recebe mensagens e as imprime.
+
+No diagrama acima, "P" é nosso produtor e "C" é nosso consumidor. A caixa no meio é uma fila (queue) - um buffer de mensagens que RabbitMQ mantém em nome do consumidor.
+
 ***
 #### Comunicação Publish e Subscribe
 ***
+
+Na arquitetura de software, publish-subscribe é um padrão de mensagens, na qual envia-se mensagens para vários consumidores.
+
+![pubsub](https://user-images.githubusercontent.com/14116020/27462520-c02f3026-5797-11e7-9f71-fa2bd29a666c.png)
+
+Basicamente um produtor irá publicar uma mensagem e os consumidores que queiram receber essa mensagem deve se inscrever para receber essas mensagens, nem o produtor nem o consumidor sabe da existencia do outro.
+
+Essencialmente, as mensagens de publicadas serão transmitidas para todos os receptores que se inscreverem.
+
+A idéia central desse modelo de mensagens é que o produtor nunca envia mensagens diretamente para uma fila como acontece na comunicação simples. Na verdade, muitas vezes o produtor nem sabe se uma mensagem será entregue a alguma fila.
+
+Em vez disso, o produtor só pode enviar mensagens para um exchange. Um exchange por um lado, recebe mensagens de produtores e o outro lado as empurra para filas. O Exchange deve saber exatamente o que fazer com uma mensagem que recebe. Ele pode anexar em uma fila particular, pode anexar em várias filas, ou simplismente descartar. As regras para isso são definidas pelo tipo de exchange, para o nosso tipo de comunicação PUBSUB iremos usar o exchange do tipo **fanout** definida pelo RabbitMQ.
+
+Esse tipo de comunicação é muito utilizando em alguns frameworks em javascript como Meteor que utiliza dessa comunicação para passar dados do backend para o frontend.
 
 ***
 #### Comunicação RPC
