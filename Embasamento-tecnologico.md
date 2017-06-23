@@ -1,11 +1,18 @@
 ## Embasamento Tecnologico
-***
 
-As técnologias utilizadas foram a linguagem Ruby bunny e o RabbitMQ.
+As técnologias utilizadas foram a linguagem Ruby e o serviço do RabbitMQ.
+
+***
+#### Ruby
+***
 
 Ruby é uma linguagem de programação interpretada multiparadigma, de tipagem dinâmica e forte, com gerenciamento de memória automático, originalmente planejada e desenvolvida no Japão em 1995, por Yukihiro "Matz" Matsumoto, para ser usada como linguagem de script.[1]
 
-RabbitMQ é um corretor de mensagens: aceita e encaminha mensagens. Você pode pensar sobre isso como um escritório de correios: quando você coloca o correio que deseja postar em uma caixa de publicação, você pode ter certeza de que o Sr. Postman acabará por entregar o e-mail ao destinatário. Nesta analogia, RabbitMQ é uma caixa postal, uma agência postal e um carteiro.
+***
+#### RabbitMQ
+***
+
+RabbitMQ é um message broker: aceita e encaminha mensagens. Você pode pensar sobre isso como um escritório de correios: quando você coloca o correio que deseja postar em uma caixa de publicação, você pode ter certeza de que o Sr. Postman acabará por entregar o e-mail ao destinatário. Nesta analogia, RabbitMQ é uma caixa postal, uma agência postal e um carteiro.
 
 A principal diferença entre RabbitMQ e o escritório de correios é que ele não trata do papel, mas aceita, armazena e encaminha bolhas binárias de dados - mensagens.
 
@@ -26,5 +33,21 @@ O consumo tem um significado semelhante ao recebimento. Um consumidor é um prog
 Observe que o produtor, o consumidor e o corretor não precisam residir no mesmo host; Na maioria das aplicações, eles não residem.
 
 RabbitMQ é o agente de mensagens de código aberto mais popular presente em várias empresas grandes e pequenas.[2]
+
+***
+#### Comunicação Simples
+***
+
+***
+#### Comunicação Publish e Subscribe
+***
+
+***
+#### Comunicação RPC
+***
+
+***
+#### Referências
+***
 
 Para mais informações acesse: https://www.rabbitmq.com/
