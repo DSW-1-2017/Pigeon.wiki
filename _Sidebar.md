@@ -4,6 +4,6 @@
 * [[Gerenciamento]]
 * [[Planejamento]]
 * [[Framework]]
-* [[Embasamento tecnologico]]
+* [[Embasamento Tecnológico]]
 * [[Diagrama de Classe]]
 * [[Como usar]]
