@@ -1,18 +1,66 @@
-## Como instanciar o framework
+## Instalação
 Não está publicado no rubygems. Fazer o clone do projeto e dentro do diretório:
 
 ```
 $ gem install ./pigeon-0.0.1.gem
 ```
 
-***
-#### Licença do framework
-***
+## Uso
+# Simple e PubSub
+Para ter o modo de comunicação simple, basta passar como parâmetro um symbol que identifica que é simple.
+Exemplo para o producer:
+```ruby
+require 'pigeon'
 
-A licença GNU recebe esta abreviação, porque foi criada pelo projeto GNU, ela é mais comumente chamada de GPL e possui três versões no nosso caso estamos usando a versão 3 dela, cada versão tenta aclarar questões ficam ambíguas e que permitiam diferentes interpretações. 
+#Example
+#You only need to change :simple to :pubsub in client.rb and server.rb
+producer = Pigeon::ProducerCommunication.new(:simple, 'localhost')
+producer.communicator.setup('x')
+producer.communicator.send("hello")
+```
 
-Todo código ou projeto que for lançado com a licença GPL irá continuar para sempre com a licença e ainda que receba alterações e for distribuído, ele continuará como GPL. Isto significa que o Copyrigth, a licença que escolhi para os meus direitos, deverão ser mantidos por qualquer outro que fizer modificações no conteúdo.
+Exemplo para o Receiver:
+```ruby
+require 'pigeon'
+#Example
+#You only need to change :simple to :pubsub in client.rb and server.rb
+receiver = Pigeon::ConsumerCommunication.new(:simple, 'localhost')
+receiver.communicator.listen('x')
+receiver.communicator.subscribe do |info, properties, body|
+  puts "[X] #{body}"
+  "Server's response!"
+end
+```
+Para ativar o pub/sub, precisa-se apenas passar o symbol pubsub como parâmetro.
+# RPC
+Para ativar o modo rpc, além de passar com argumento o symbol rpc, o send será um bloco, já que ele recebe uma resposta:
 
+Exemplo producer:
+```ruby
+require 'lib/pigeon.rb'
+
+#Example
+#You only need to change :simple to :pubsub in client.rb and server.rb
+receiver = Pigeon::ConsumerCommunication.new(:rpc, 'localhost')
+receiver.communicator.listen('x')
+receiver.communicator.subscribe do |info, properties, body|
+  puts "[X] #{body}"
+  "Server's response!"
+end
+```
+Receiver:
+```ruby
+require 'pigeon'
+
+#Example
+#You only need to change :simple to :pubsub in client.rb and server.rb
+receiver = Pigeon::ConsumerCommunication.new(:rpc, 'localhost')
+receiver.communicator.listen('x')
+receiver.communicator.subscribe do |info, properties, body|
+  puts "[X] #{body}"
+  "Server's response!"
+end
+```
 ***
 #### Bônus
 ***
