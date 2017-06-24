@@ -9,6 +9,18 @@ As técnologias utilizadas foram a linguagem Ruby e o serviço do RabbitMQ.
 Ruby é uma linguagem de programação interpretada multiparadigma, de tipagem dinâmica e forte, com gerenciamento de memória automático, originalmente planejada e desenvolvida no Japão em 1995, por Yukihiro "Matz" Matsumoto, para ser usada como linguagem de script.[1]
 
 ***
+#### AMQP
+***
+
+AMQP ou “Advanced Message Queuing Protocol” é um protocolo de comunicação que permite que aplicações se comuniquem. Ele foi desenvolvido como uma alternativa aberta aos middlewares proprietários de mensageria. Dentre as características mais importantes do 
+RabbitMQ é interessante citar a confiabilidade, segurança, tolerância a falhas e interoperabilidade.
+
+Devido a essas características, como a confiabilidade e interoperabilidade entre tecnologias e plataformas, diversas empresas, como  JP Morgan, a NASA, o Google, utilizam AMQP.
+
+Somado a isso, ele suporta diversas arquiteturas de broker, como o RabbitMQ, ActiveMQ, ZeroQ, entre outros. Nesse projeto foi o utilizado o RabbitMQ como base.
+
+
+***
 #### RabbitMQ
 ***
 
